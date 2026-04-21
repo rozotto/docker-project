@@ -5,4 +5,4 @@ docker-compose up --build
 http://localhost:5000
 
 ## Docker Hub
-https://hub.docker.com/r/yourusername/app
+https://hub.docker.com/r/rozotto/app
